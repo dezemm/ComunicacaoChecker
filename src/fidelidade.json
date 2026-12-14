@@ -1,0 +1,512 @@
+[
+  {
+    "id": "acfarma",
+    "nome": "ASSOCIAÇÃO CATARINENSE DE FARMÁCIAS",
+    "big": "http://acfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://acfarma.bigconecta.com.br/estabelecimentos/"
+  },
+  {
+    "id": "agafarma",
+    "nome": "AGAFARMA",
+    "big": "http://agafarma.bigconecta.com.br/wpegaautor/wsconvenio.asmx",
+    "web": "http://agafarma.bigconecta.com.br/estabelecimentos/"
+  },
+  {
+    "id": "associadas",
+    "nome": "REDE ASSOCIADAS",
+    "big": "http://associadas.bigconecta.com.br/wpegaautor/",
+    "web": "http://associadas.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "augefarma",
+    "nome": "AUGEFARMA",
+    "big": "http://augefarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://augefarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmafort",
+    "nome": "ASSOCIACAO DOS PROPRIETARIOS DA MARCA FARMAFO",
+    "big": "http://farmafort.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmafort.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "biodrogas",
+    "nome": "ASSOC. DAS DRO.FARM. E LJS DE HPC DO BIODROGAS",
+    "big": "http://biodrogas.bigconecta.com.br/wpegaautor/",
+    "web": "http://biodrogas.bigconecta.com.br/estabelecimentos/"
+  },
+  {
+    "id": "boafarma",
+    "nome": "BOA FARMA",
+    "big": "http://boafarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://boafarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "convemcard",
+    "nome": "CONVEMCARD CONVENIOS EMPRESARIAIS",
+    "big": "http://convemcard.bigconecta.com.br/wpegaautor/",
+    "web": "http://convemcard.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "cityfarma",
+    "nome": "ASSIFERJ - ASSOC. IND. DE FARMACIAS E DROGARI",
+    "big": "http://cityfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://cityfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "coopefarmarn",
+    "nome": "COOPEFARMA",
+    "big": "http://coopefarmarn.bigconecta.com.br/wpegaautor/",
+    "web": "http://coopefarmarn.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "descontofacil",
+    "nome": "DESCONTO FACIL",
+    "big": "http://descontofacil.bigconecta.com.br/wpegaautor/",
+    "web": "http://descontofacil.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogariasbrasileiras",
+    "nome": "A MAIS UNIVERSIDADE NOVO CONCEITO COMERCIO DE",
+    "big": "http://drogariasbrasileiras.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogariasbrasileiras.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogariaslegitima",
+    "nome": "LEGITIMA IDEIAS LICENCIADORA LTDA - EPP",
+    "big": "http://drogariaslegitima.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogariaslegitima.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogariasprime",
+    "nome": "DROGARIAS PRIME",
+    "big": "http://drogariasprime.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogariasprime.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "dsgfarma",
+    "nome": "DSGFARMA",
+    "big": "http://dsgfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://dsgfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "entrefarma",
+    "nome": "ASSOCIACAO DE FARM. E DROGARIAS INDEPENDENTES",
+    "big": "http://entrefarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://entrefarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "extrapopular",
+    "nome": "EXTRAPOPULAR",
+    "big": "http://extrapopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://extrapopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farma100",
+    "nome": "FARMA100",
+    "big": "http://farma100.bigconecta.com.br/wpegaautor/",
+    "web": "http://farma100.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmaciascavalcante",
+    "nome": "ANTONIO CAVALCANTE MELO ME",
+    "big": "http://farmaciascavalcante.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmaciascavalcante.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmaecia",
+    "nome": "ASSOCIACAO INDEPENDENTE DE FARMACIAS E DROGAR",
+    "big": "http://farmaecia.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmaecia.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmaefarma",
+    "nome": "FARMA E FARMA",
+    "big": "http://farmaefarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmaefarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmagente",
+    "nome": "FARMAGENTE",
+    "big": "http://farmagente.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmagente.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmagnus",
+    "nome": "FARMAGNUS",
+    "big": "http://farmagnus.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmagnus.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmagnuspopular",
+    "nome": "FARMAGNUS POPULAR",
+    "big": "http://farmagnuspopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmagnuspopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmapopular",
+    "nome": "PRESTADORA DE SERVIÇOS MARQUES E SILVA LTDA",
+    "big": "http://farmapopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmapopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmatotal",
+    "nome": "FRANCHISING TOTAL LTDA",
+    "big": "http://farmatotal.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmatotal.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmavale",
+    "nome": "REDE UNIÃO DE DROGARIAS DE S.J.CAMPOS J.C.V.V",
+    "big": "http://farmavale.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmavale.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmelhor",
+    "nome": "FARMELHOR GESTAO DE NEGOCIO LTDA",
+    "big": "http://farmelhor.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmelhor.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "fazfarma",
+    "nome": "FAZ FARMA",
+    "big": "http://fazfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://fazfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "grupofarma",
+    "nome": "GRUPO FARMA",
+    "big": "http://grupofarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://grupofarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "hiperpopular",
+    "nome": "HIPERPOPULAR",
+    "big": "http://hiperpopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://hiperpopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "ligafarma",
+    "nome": "REDE LIGA FARMA ADMINISTRAÇÃO E SERVIÇOS LTDA",
+    "big": "http://ligafarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://ligafarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "amadeusmais",
+    "nome": "DROGARIA AMADEUS",
+    "big": "http://amadeusmais.ddns.net/wpegaautor/",
+    "web": "http://amadeusmais.ddns.net/webestabelecimentos/"
+  },
+  {
+    "id": "maisbrasil",
+    "nome": "DSG MAIS BRASIL LTDA",
+    "big": "http://maisbrasil.bigconecta.com.br/wpegaautor/",
+    "web": "http://maisbrasil.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "maissaude",
+    "nome": "MAIS SAUDE",
+    "big": "http://maissaude.bigconecta.com.br/wpegaautor/",
+    "web": "http://maissaude.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "maxifarma",
+    "nome": "MAXIFARMA COMERCIAL FARMACEUTICA LTDA",
+    "big": "http://maxifarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://maxifarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "maxipopular",
+    "nome": "MAXI POPULAR",
+    "big": "http://maxipopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://maxipopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "megapharma",
+    "nome": "MEGAPHARMA",
+    "big": "http://megapharma.bigconecta.com.br/wpegaautor/",
+    "web": "http://megapharma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "megapopular",
+    "nome": "MEGAPOPULAR",
+    "big": "http://megapopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://megapopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "mgfarma",
+    "nome": "MGFARMA",
+    "big": "http://mgfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://mgfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "minasfarma",
+    "nome": "PRESTADORA DE SERVIÇOS MARQUES E SILVA LTDA",
+    "big": "http://minasfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://minasfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "multeconomica",
+    "nome": "MULTECONOMICA",
+    "big": "http://multeconomica.bigconecta.com.br/wpegaautor/",
+    "web": "http://multeconomica.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "multmais",
+    "nome": "MULTMAIS",
+    "big": "http://multmais.bigconecta.com.br/wpegaautor/",
+    "web": "http://multmais.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "nossarede",
+    "nome": "NOSSA REDE",
+    "big": "http://nossarede.bigconecta.com.br/wpegaautor/",
+    "web": "http://nossarede.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "nossaredepopular",
+    "nome": "NOSSA REDE POPULAR",
+    "big": "http://nossaredepopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://nossaredepopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "novarede",
+    "nome": "NOVA REDE DROGARIAS GESTAO E CONSULTORIA LTDA",
+    "big": "http://novarede.bigconecta.com.br/wpegaautor/",
+    "web": "http://novarede.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "poupaminas",
+    "nome": "POUPAMINAS",
+    "big": "http://poupaminas.bigconecta.com.br/wpegaautor/",
+    "web": "http://poupaminas.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "poupemais",
+    "nome": "O RIO TEM REMEDIO LICENCIAMENTO E COMERCIO LT",
+    "big": "http://poupemais.bigconecta.com.br/wpegaautor/",
+    "web": "http://poupemais.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redeasfar",
+    "nome": "ASFAR LTDA ME",
+    "big": "http://redeasfar.bigconecta.com.br/wpegaautor/",
+    "web": "http://redeasfar.bigconecta.com.br/estabelecimentos/"
+  },
+  {
+    "id": "redeatual",
+    "nome": "ATUAL FARMA REPRESENTACOES E CONSULTORIA LTDA",
+    "big": "http://redeatual.bigconecta.com.br/wpegaautor/",
+    "web": "http://redeatual.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redecarioca",
+    "nome": "REDE CARIOCA",
+    "big": "http://redecarioca.bigconecta.com.br/wpegaautor/",
+    "web": "http://redecarioca.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redeconceito",
+    "nome": "REDE CONCEITO",
+    "big": "http://redeconceito.bigconecta.com.br/wpegaautor/",
+    "web": "http://redeconceito.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redeconviva",
+    "nome": "REDE CONVIVA",
+    "big": "http://redeconviva.bigconecta.com.br/wpegaautor/",
+    "web": "http://redeconviva.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "rededias",
+    "nome": "FARMACIA DIAS LTDA",
+    "big": "http://rededias.bigconecta.com.br/wpegaautor/",
+    "web": "http://rededias.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redefarma",
+    "nome": "ASSOCIACAO DE FARM. DROG. INDEPENDENTES MG",
+    "big": "http://redefarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://redefarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redemais",
+    "nome": "MAIS FARMA",
+    "big": "http://redemais.bigconecta.com.br/wpegaautor/",
+    "web": "http://redemais.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redepratika",
+    "nome": "REDE PRATIKA",
+    "big": "http://redepratika.bigconecta.com.br/wpegaautor/",
+    "web": "http://redepratika.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redermfarma",
+    "nome": "PRESTADORA DE SERVIÇOS MARQUES E SILVA LTDA",
+    "big": "http://redermfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://redermfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redesanar",
+    "nome": "REDE SANAR",
+    "big": "http://redesanar.bigconecta.com.br/wpegaautor/",
+    "web": "http://redesanar.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redetche",
+    "nome": "REDE TCHE",
+    "big": "http://redetche.bigconecta.com.br/wpegaautor/",
+    "web": "http://redetche.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redevida",
+    "nome": "ASSOC DE FARMACIAS A DROGARIAS ASFAR",
+    "big": "http://redevida.bigconecta.com.br/wpegaautor/",
+    "web": "http://redevida.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "rmfarma",
+    "nome": "RMFARMA",
+    "big": "http://rmfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://rmfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "sisfarma",
+    "nome": "MARLI MIRANDA DOS SANTOS ME",
+    "big": "http://sisfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://sisfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "stylofarma",
+    "nome": "STYLOFARMA",
+    "big": "http://stylofarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://stylofarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "superpopular",
+    "nome": "SUPER POPULAR",
+    "big": "http://superpopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://superpopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "trajano",
+    "nome": "STYLOFARMA PRESTACAO DE SERVICOS E CONSULTORI",
+    "big": "http://trajano.bigconecta.com.br/wpegaautor/",
+    "web": "http://trajano.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "ultrapopular",
+    "nome": "ASFAPOP - ASSOCIAÇÃO DE FARMÁCIAS E DROGARIAS",
+    "big": "http://ultrapopular.bigconecta.com.br/wpegaautor/",
+    "web": "http://ultrapopular.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "uniaofarma",
+    "nome": "ASSOCIAÇÃO DA UNIAO DE FARMACIAS E DROGARIAS",
+    "big": "http://uniaofarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://uniaofarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "unidasfarma",
+    "nome": "REDE DE FARMACIAS DO ESTADO DO RIO DE JANEIRO",
+    "big": "http://unidasfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://unidasfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "unifarma",
+    "nome": "UNIFARMA REDE UNIFICADA DE FARMÁCIAS LTDA",
+    "big": "http://unifarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://unifarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "vivamais",
+    "nome": "O RIO TEM REMEDIO LICENCIAMENTO E COMERCIO LT",
+    "big": "http://vivamais.bigconecta.com.br/wpegaautor/",
+    "web": "http://vivamais.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "azfarma",
+    "nome": "FARMACIA BEM VIVER LTDA - ME",
+    "big": "http://azfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://azfarma.bigconecta.com.br/estabelecimentos/"
+  },
+  {
+    "id": "comprecerto",
+    "nome": "COMPRE CERTO SERVICOS LTDA",
+    "big": "http://comprecerto.bigconecta.com.br/wpegaautor/",
+    "web": "http://comprecerto.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "cooperfarma",
+    "nome": "AFIIRCOOP - ASSOCIAÇÃO DAS FARMACIAS COOPERFA",
+    "big": "http://cooperfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://cooperfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogamais",
+    "nome": "DROGAMAIS",
+    "big": "http://drogamais.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogamais.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogarede",
+    "nome": "AFIMINAS LTDA",
+    "big": "http://drogarede.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogarede.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogariasmaestra",
+    "nome": "SODEFAR",
+    "big": "http://drogariasmaestra.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogariasmaestra.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "drogariatotal",
+    "nome": "REDE TOTAL CONVENIOS LTDA",
+    "big": "http://drogariatotal.bigconecta.com.br/wpegaautor/",
+    "web": "http://drogariatotal.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "farmavip",
+    "nome": "REDE FARMAVIP - ADMINISTRAÇÃO DE CONVENIOS",
+    "big": "http://farmavip.bigconecta.com.br/wpegaautor/",
+    "web": "http://farmavip.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "g10",
+    "nome": "G10 FRANCHISING S/A",
+    "big": "http://g10.bigconecta.com.br/wpegaautor/",
+    "web": "http://g10.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "gruposantoandre",
+    "nome": "GRUPO SANTO ANDRE",
+    "big": "http://gruposantoandre.bigconecta.com.br/wpegaautor/",
+    "web": "http://gruposantoandre.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "hiperfarma",
+    "nome": "ASSOC DE FARM AUT DE CTBA E REGIAO (ASFACUR)",
+    "big": "http://hiperfarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://hiperfarma.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redefarmes",
+    "nome": "REDE DE FARMACIAS ESPIRITO SANTENSE FARMES",
+    "big": "http://redefarmes.bigconecta.com.br/wpegaautor/",
+    "web": "http://redefarmes.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "redeinova",
+    "nome": "REDE INOVA",
+    "big": "http://redeinova.bigconecta.com.br/wpegaautor/",
+    "web": "http://redeinova.bigconecta.com.br/webestabelecimentos/"
+  },
+  {
+    "id": "uaifarma",
+    "nome": "ASSOCIACAO SUL MINEIRA DE FARMACIAS - ASMF",
+    "big": "http://uaifarma.bigconecta.com.br/wpegaautor/",
+    "web": "http://uaifarma.bigconecta.com.br/webestabelecimentos/"
+  }
+]

@@ -1,0 +1,645 @@
+{
+  "integracoes": [
+    {
+      "id": "qr",
+      "nome": "QR Linx",
+      "host": "api.linxpayhub.com.br",
+      "porta": 443,
+      "url": "https://api.linxpayhub.com.br/wallet-hub-qrlinx/v1/pos/st"
+    },
+    {
+      "id": "tef",
+      "nome": "TEF",
+      "host": "tef-stlb01.linxsaas.com.br",
+      "porta": 7800,
+      "url": null
+    },
+    {
+      "id": "ifood",
+      "nome": "iFood",
+      "host": "merchant-api.ifood.com.br",
+      "porta": 443,
+      "url": "https://merchant-api.ifood.com.br/"
+    },
+    {
+      "id": "rv",
+      "nome": "Recarga RV",
+      "host": "xml2.cellcard.com.br",
+      "porta": 4443,
+      "url": "https://xml2.cellcard.com.br:4443/integracao_xml.php"
+    },
+    {
+      "id": "funcional",
+      "nome": "Funcional Card",
+      "host": "www.funcionalcard.com.br",
+      "porta": 443,
+      "url": "https://www.funcionalcard.com.br/wsAutorizacao/service.asmx"
+    },
+    {
+      "id": "licenca-big",
+      "nome": "Licença Sistema BIG",
+      "host": "api.linx.com.br",
+      "porta": 443,
+      "url": "https://api.linx.com.br/app-licensing"
+    },
+    {
+      "id": "dermaclub",
+      "nome": "DermaClub",
+      "host": "gateway.zicardapi.com.br",
+      "porta": 443,
+      "url": "https://gateway.zicardapi.com.br/trackingsales/v03/autorizador/"
+    },
+    {
+      "id": "epharma",
+      "nome": "Epharma",
+      "host": "api.epharma.com.br",
+      "porta": 443,
+      "url": "https://api.epharma.com.br/"
+    },
+    {
+      "id": "farmacias-app",
+      "nome": "Farmacias APP",
+      "host": "api.farmaciasapp.com.br",
+      "porta": 443,
+      "url": "https://api.farmaciasapp.com.br"
+    }
+  ],
+  "retaguarda": [
+    {
+      "id": "dome-linx",
+      "nome": "DOME — Linx",
+      "host": "dome.linx.com.br",
+      "porta": 443,
+      "url": "https://dome.linx.com.br/integracao/api/"
+    },
+    {
+      "id": "dome-azure",
+      "nome": "DOME — Azure",
+      "host": "domeapi-prod.azurewebsites.net",
+      "porta": 443,
+      "url": "https://domeapi-prod.azurewebsites.net/api/"
+    },
+    {
+      "id": "imendes-status",
+      "nome": "iMendes — GetStatusCliente",
+      "host": "consultatributos.com.br",
+      "porta": 8080,
+      "url": "http://consultatributos.com.br:8080/api/v1/public/GetStatusCliente/"
+    },
+    {
+      "id": "imendes-federal",
+      "nome": "iMendes — Federal",
+      "host": "consultatributos.com.br",
+      "porta": 8080,
+      "url": "http://consultatributos.com.br:8080/api/v1/public/Federal"
+    },
+    {
+      "id": "imendes-estadual",
+      "nome": "iMendes — EstadualConfigTrib",
+      "host": "consultatributos.com.br",
+      "porta": 8080,
+      "url": "http://consultatributos.com.br:8080/api/v1/public/EstadualConfigTrib"
+    },
+    {
+      "id": "imendes-dados",
+      "nome": "iMendes — EnviaRecebeDados",
+      "host": "consultatributos.com.br",
+      "porta": 8080,
+      "url": "http://consultatributos.com.br:8080/api/v1/public/EnviaRecebeDados"
+    },
+    {
+      "id": "equals",
+      "nome": "Conciliação de cartão (Equals)",
+      "host": "ws-conciliacao.linxsaas.com.br",
+      "porta": 443,
+      "url": "https://ws-conciliacao.linxsaas.com.br/ws_RelatoriosConciliacao.asmx?WSDL"
+    },
+    {
+      "id": "sngpc",
+      "nome": "Envio de SNGPC",
+      "host": "sngpc.anvisa.gov.br",
+      "porta": 443,
+      "url": "https://sngpc.anvisa.gov.br/webservice/sngpc.asmx"
+    },
+    {
+      "id": "relatorios-big",
+      "nome": "Relatorios BIG",
+      "host": "relatorios.bigsistemas.com.br",
+      "porta": 80,
+      "url": "http://relatorios.bigsistemas.com.br/wsrelatorios.asmx"
+    },
+    {
+      "id": "plugpharma",
+      "nome": "PlugPharma",
+      "host": "plug.linxfarma.com",
+      "porta": 8080,
+      "url": "http://plug.linxfarma.com:8080/palas.server.webservice.transmissao/TransmissaoWS?wsdl"
+    }
+  ],
+  "farmaciaPopular": [
+    {
+      "id": "farmacia-producao",
+      "nome": "Farmácia Popular — Produção",
+      "host": "farmaciapopular-autorizador.saude.gov.br",
+      "porta": 443,
+      "url": "https://farmaciapopular-autorizador.saude.gov.br/farmaciapopular-autorizador/services/ServicoSolicitacaoWS?wsdl"
+    },
+    {
+      "id": "farmacia-homologacao",
+      "nome": "Farmácia Popular — Homologação",
+      "host": "farmaciapopular-autorizador-homologacao.saude.gov.br",
+      "porta": 443,
+      "url": "https://farmaciapopular-autorizador-homologacao.saude.gov.br/farmaciapopular-autorizador/services/ServicoSolicitacaoWS?wsdl"
+    }
+  ],
+  "sefazNfe": [
+    {
+      "id": "nfe-AC",
+      "nome": "Acre",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AC",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-AL",
+      "nome": "Alagoas",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AL",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-AP",
+      "nome": "Amapá",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AP",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-AM",
+      "nome": "Amazonas",
+      "host": "nfe.sefaz.am.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.am.gov.br/services2/services/NfeStatusServico4",
+      "uf": "AM",
+      "autorizador": "AM"
+    },
+    {
+      "id": "nfe-BA",
+      "nome": "Bahia",
+      "host": "nfe.sefaz.ba.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.ba.gov.br/webservices/NFeStatusServico4/NFeStatusServico4.asmx",
+      "uf": "BA",
+      "autorizador": "BA"
+    },
+    {
+      "id": "nfe-CE",
+      "nome": "Ceará",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "CE",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-DF",
+      "nome": "Distrito Federal",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "DF",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-ES",
+      "nome": "Espírito Santo",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "ES",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-GO",
+      "nome": "Goiás",
+      "host": "nfe.sefaz.go.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeStatusServico4?wsdl",
+      "uf": "GO",
+      "autorizador": "GO"
+    },
+    {
+      "id": "nfe-MA",
+      "nome": "Maranhão",
+      "host": "www.sefazvirtual.fazenda.gov.br",
+      "porta": 443,
+      "url": "https://www.sefazvirtual.fazenda.gov.br/NFeStatusServico4/NFeStatusServico4.asmx",
+      "uf": "MA",
+      "autorizador": "SVAN"
+    },
+    {
+      "id": "nfe-MT",
+      "nome": "Mato Grosso",
+      "host": "nfe.sefaz.mt.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.mt.gov.br/nfews/v2/services/NfeStatusServico4?wsdl",
+      "uf": "MT",
+      "autorizador": "MT"
+    },
+    {
+      "id": "nfe-MS",
+      "nome": "Mato Grosso do Sul",
+      "host": "nfe.sefaz.ms.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.ms.gov.br/ws/NFeStatusServico4",
+      "uf": "MS",
+      "autorizador": "MS"
+    },
+    {
+      "id": "nfe-MG",
+      "nome": "Minas Gerais",
+      "host": "nfe.fazenda.mg.gov.br",
+      "porta": 443,
+      "url": "https://nfe.fazenda.mg.gov.br/nfe2/services/NFeStatusServico4",
+      "uf": "MG",
+      "autorizador": "MG"
+    },
+    {
+      "id": "nfe-PA",
+      "nome": "Pará",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PA",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-PB",
+      "nome": "Paraíba",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PB",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-PR",
+      "nome": "Paraná",
+      "host": "nfe.sefa.pr.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefa.pr.gov.br/nfe/NFeStatusServico4?wsdl",
+      "uf": "PR",
+      "autorizador": "PR"
+    },
+    {
+      "id": "nfe-PE",
+      "nome": "Pernambuco",
+      "host": "nfe.sefaz.pe.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.pe.gov.br/nfe-service/services/NFeStatusServico4",
+      "uf": "PE",
+      "autorizador": "PE"
+    },
+    {
+      "id": "nfe-PI",
+      "nome": "Piauí",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PI",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-RJ",
+      "nome": "Rio de Janeiro",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RJ",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-RN",
+      "nome": "Rio Grande do Norte",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RN",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-RS",
+      "nome": "Rio Grande do Sul",
+      "host": "nfe.sefazrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefazrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RS",
+      "autorizador": "RS"
+    },
+    {
+      "id": "nfe-RO",
+      "nome": "Rondônia",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RO",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-RR",
+      "nome": "Roraima",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RR",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-SC",
+      "nome": "Santa Catarina",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "SC",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-SP",
+      "nome": "São Paulo",
+      "host": "nfe.fazenda.sp.gov.br",
+      "porta": 443,
+      "url": "https://nfe.fazenda.sp.gov.br/ws/nfestatusservico4.asmx",
+      "uf": "SP",
+      "autorizador": "SP"
+    },
+    {
+      "id": "nfe-SE",
+      "nome": "Sergipe",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "SE",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "nfe-TO",
+      "nome": "Tocantins",
+      "host": "nfe.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfe.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "TO",
+      "autorizador": "SVRS"
+    }
+  ],
+  "sefaz": [
+    {
+      "id": "AC",
+      "nome": "Acre",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AC",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "AL",
+      "nome": "Alagoas",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AL",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "AP",
+      "nome": "Amapá",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "AP",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "AM",
+      "nome": "Amazonas",
+      "host": "nfce.sefaz.am.gov.br",
+      "porta": 443,
+      "url": "https://nfce.sefaz.am.gov.br/nfce-services/services/NfeStatusServico4",
+      "uf": "AM",
+      "autorizador": "AM"
+    },
+    {
+      "id": "BA",
+      "nome": "Bahia",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "BA",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "CE",
+      "nome": "Ceará",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "CE",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "DF",
+      "nome": "Distrito Federal",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "DF",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "ES",
+      "nome": "Espírito Santo",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "ES",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "GO",
+      "nome": "Goiás",
+      "host": "nfe.sefaz.go.gov.br",
+      "porta": 443,
+      "url": "https://nfe.sefaz.go.gov.br/nfe/services/NFeStatusServico4",
+      "uf": "GO",
+      "autorizador": "GO"
+    },
+    {
+      "id": "MA",
+      "nome": "Maranhão",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "MA",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "MT",
+      "nome": "Mato Grosso",
+      "host": "nfce.sefaz.mt.gov.br",
+      "porta": 443,
+      "url": "https://nfce.sefaz.mt.gov.br/nfcews/services/NFeStatusServico4",
+      "uf": "MT",
+      "autorizador": "MT"
+    },
+    {
+      "id": "MS",
+      "nome": "Mato Grosso do Sul",
+      "host": "nfce.sefaz.ms.gov.br",
+      "porta": 443,
+      "url": "https://nfce.sefaz.ms.gov.br/ws/NFeStatusServico4",
+      "uf": "MS",
+      "autorizador": "MS"
+    },
+    {
+      "id": "MG",
+      "nome": "Minas Gerais",
+      "host": "nfce.fazenda.mg.gov.br",
+      "porta": 443,
+      "url": "https://nfce.fazenda.mg.gov.br/nfce/services/NFeStatusServico4",
+      "uf": "MG",
+      "autorizador": "MG"
+    },
+    {
+      "id": "PA",
+      "nome": "Pará",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PA",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "PB",
+      "nome": "Paraíba",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PB",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "PR",
+      "nome": "Paraná",
+      "host": "nfce.sefa.pr.gov.br",
+      "porta": 443,
+      "url": "https://nfce.sefa.pr.gov.br/nfce/NFeStatusServico4",
+      "uf": "PR",
+      "autorizador": "PR"
+    },
+    {
+      "id": "PE",
+      "nome": "Pernambuco",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PE",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "PI",
+      "nome": "Piauí",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "PI",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "RJ",
+      "nome": "Rio de Janeiro",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RJ",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "RN",
+      "nome": "Rio Grande do Norte",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RN",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "RS",
+      "nome": "Rio Grande do Sul",
+      "host": "nfce.sefazrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.sefazrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RS",
+      "autorizador": "RS"
+    },
+    {
+      "id": "RO",
+      "nome": "Rondônia",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RO",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "RR",
+      "nome": "Roraima",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "RR",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "SC",
+      "nome": "Santa Catarina",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "SC",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "SP",
+      "nome": "São Paulo",
+      "host": "nfce.fazenda.sp.gov.br",
+      "porta": 443,
+      "url": "https://nfce.fazenda.sp.gov.br/ws/NFeStatusServico4.asmx",
+      "uf": "SP",
+      "autorizador": "SP"
+    },
+    {
+      "id": "SE",
+      "nome": "Sergipe",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "SE",
+      "autorizador": "SVRS"
+    },
+    {
+      "id": "TO",
+      "nome": "Tocantins",
+      "host": "nfce.svrs.rs.gov.br",
+      "porta": 443,
+      "url": "https://nfce.svrs.rs.gov.br/ws/NfeStatusServico/NfeStatusServico4.asmx",
+      "uf": "TO",
+      "autorizador": "SVRS"
+    }
+  ]
+}

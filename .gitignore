@@ -1,0 +1,31 @@
+# --- Saídas de compilação do .NET ---
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.pdb
+
+# --- Executável publicado ---
+# A pasta Aplicativo é gerada por build/compilar.ps1 e distribuída como .zip
+# na página de Releases do GitHub (o .exe tem cerca de 68 MB).
+/Aplicativo/
+/dist/
+*.zip
+
+# --- Dados locais gerados pelo app ---
+# Histórico de operações e pontos de restauração (modo portátil)
+Dados/
+# Relatórios gerados por --validar e --testar-publicos
+validacao-local.txt
+testes-publicos.txt
+
+# --- Ferramentas locais ---
+graphify-out/
+.claude/
+
+# --- Sistema operacional ---
+Thumbs.db
+desktop.ini
+.DS_Store

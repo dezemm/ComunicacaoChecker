@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ComunicacaoChecker</AssemblyName>
+    <Product>Comunicação Checker</Product>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>assets\icone.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="integracoes.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <EmbeddedResource Include="Rede.ps1" />
+    <EmbeddedResource Include="fidelidade.json" LogicalName="ComunicacaoChecker.Fidelidade" />
+    <EmbeddedResource Include="convenio.json" LogicalName="ComunicacaoChecker.Convenio" />
+    <EmbeddedResource Include="assets\icone.ico" LogicalName="ComunicacaoChecker.AppIcon" />
+  </ItemGroup>
+</Project>
