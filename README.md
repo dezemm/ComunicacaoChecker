@@ -86,10 +86,10 @@ O histórico e os pontos de restauração ficam na pasta **`Dados`**, ao lado do
 
 ## Ajustar os endereços (`integracoes.json`)
 
-Se a loja usa outro servidor, por exemplo outro TEF, edite o `integracoes.json` com o Bloco de Notas, salvando em UTF-8:
+Se a loja usa outro servidor, por exemplo no envio de SNGPC, edite o `integracoes.json` com o Bloco de Notas, salvando em UTF-8:
 
 ```json
-{ "id": "tef", "nome": "TEF", "host": "tef-stlb01.linxsaas.com.br", "porta": 7800, "url": null }
+{ "id": "sngpc", "nome": "Envio de SNGPC", "host": "sngpc.anvisa.gov.br", "porta": 443, "url": "https://sngpc.anvisa.gov.br/webservice/sngpc.asmx" }
 ```
 
 - `host` e `porta` definem o destino do teste DNS + TCP.
